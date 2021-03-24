@@ -1,8 +1,13 @@
-## Protection
-The "blessing" is distributed when an entitled source executes the command.
+## Condition
+The action (see below) takes place when an entitled source executes the command.
 
-But not all players in the word are blessed. For a player to receive the blessing he must fullfill two conditions at the time the command is executed:
+The action is player-related. All players fullfilling the following two conditions are affected by the action:
 
 1. The Player must stay in a specific region (Conscious decision)
 1. Player must have a specific "can get" permission (Authorization)
 
+## Action
+When the conditions are fullfilled, the player receives a "blessing". In technical terms, the player is temporary added to a LuckPerms group.
+
+## Notifications
+Every time the player gets this specific LuckPerms group membership, a whisper is sent to the player, regardless if the membership was received by the action above or manually by a LuckPerms command. You can configure if also a whisper should be sent when the player looses the group membership, e.g. after the time runs out.
