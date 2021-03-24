@@ -1,0 +1,1 @@
+The main purpose of this plugin is that a player can accquire temporary permission by his own (like Linux "sudo"). This plugin is written for a very specific scenario, so don't expect a general "sudo" solution here.
