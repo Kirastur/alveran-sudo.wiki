@@ -1,0 +1,1 @@
+This plugin depends on LuckPerms and WorldGuard.
