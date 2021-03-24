@@ -1,0 +1,2 @@
+## alveran
+Simply execute "/alveran" from a command block or from console. If enabled in config, "/alveran" can be executed from players as well. You can optional add a world name. If no word name is given, the world is taken from the player or the command block object. If the command is entered in the console, the system tries the string "world" if no world name is given.
