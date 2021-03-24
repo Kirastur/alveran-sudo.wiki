@@ -1,5 +1,34 @@
 ## Global
-All configuration is done in the default config file `plugins/Alveran/config.yml` Every config option has a detailed description there. There is no way to change the configuration at runtime.
+All configuration is done in the default config file `plugins/Alveran/config.yml`. There is no way to change the configuration at runtime.
 
-## Localization
+### enable-api: true
+If enabled, other Plugins can use the Alveran API.
+
+### player-can-execute-command: false
+Define if palyers can execute the alveran command. If not, only Console/RCON and command blocks can execute it. (The main purpose of Alveran is to be called by command blocks).
+
+### debug: false
+Debug will bring you additional output on the console.
+
+## Protection
+### region: alveran
+The player must stay in a specific region to get blessed. If more than one player with the appropriate permission stay inside this region, all of them are blessed. he Region must be defined in WorldGuard. The flags of the region do not matter (e.g. passthrough).
+
+### permission: alveran.acolyte
+Only players having this permission can be blessed. Permission check is done by LuckPerms, so this plugin is mandantory. The permission name is hard coded in plugin.yml, so please change it here only if you know what you are doing.
+
+## Action
+### destination-group: alveran
+The name of the group which is temporary added to the players. This group must already exists in LuckPerms. It is added as a temporary group. When the timer expires LuckPerms will remove membership automatically.
+
+### blessing-duration-hours: 24
+Define how log the player should be member of the the group. Please enter an integer. For Re-Blessing see LuckPerms config option "temporary-add-behaviour".
+
+### unbless-on-leave: true
+Select what happens if the player is logging out. If enabled on every login and logout Alveran checks membership and removes the group from the player, regardless of the timer.
+
+### notify-on-unbless: true 
+Specify if the player should get noticed when the blessing has reached its lifetime and LuckPerms has removed the group from the player (or the blessing was removed manually by a LuckPerm command). The bless and optional unbless whisper to the player are sent regardless if the groupmembership was changed by Alveran or manually by a LuckPerms command or API call, so you can only use the notification part of Alveran without using the command.
+
+## Messages (Localization)
 The whisper sent to the player depends on the player language. The language is taken from the player's locale. Per default, only the "default" langage is active which means all messages are sent in english. Please see the example in the config file how to modify the messages and add additional langauges.
