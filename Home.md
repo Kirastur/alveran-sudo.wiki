@@ -1,4 +1,4 @@
-# Welcome to the main documentation of Alveran-sudo
+Welcome to the main documentation of Alveran-sudo
 
 Please use the navigation bar on the right to select a topic.
 
