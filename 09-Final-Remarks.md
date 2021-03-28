@@ -10,10 +10,10 @@ The plugin uses bstats to collect statistical data. This contains:
 * Operating system type and version
 * Number of CPU Cores
 
-This can be disabled in plugins/bstats/config.yml. Please see https://bStats.org/ for more information
+This can be disabled in plugins/bstats/config.yml. Please see https://bStats.org/ for more information.
 
 ## Support
-For support pleae contact us at discord https://discord.gg/MBJjqUHQHR
+For support please contact us at discord https://discord.gg/MBJjqUHQHR
 
 ## Homepage
 https://www.spigotmc.org/resources/alveran-sudo.87291/
