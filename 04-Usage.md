@@ -12,4 +12,4 @@ Now you can see the result:
 1. The player gets a message about his blessing.
 1. In LuckPerms the player has an additional temp group
 
-The flags of the region do not matter (e.g. passthrough). If more than one player with the appropriate permission stay inside this region, all of them are blessed.
+The flags of the region do not matter (e.g. passthrough). If more than one player with the appropriate permission stay inside this region, all of players fullfilling the both requirements are blessed.
