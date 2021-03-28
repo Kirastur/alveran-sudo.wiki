@@ -2,5 +2,4 @@
 
 Please use the navigation bar on the right to select a topic.
 
-For support pleae contact us as discord
-  https://discord.gg/MBJjqUHQHR
+For support please contact us as discord at https://discord.gg/MBJjqUHQHR
