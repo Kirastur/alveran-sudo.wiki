@@ -1,3 +1,6 @@
+## Invocation
+Simply execute the command "/alveran" with no parameters.
+
 ## Condition
 The action (see below) takes place when an entitled source executes the command.
 
