@@ -4,3 +4,4 @@
 * [[Business Logic]]
 * [[Usage Example]]
 * [[Commands]]
+* [[Permissions]]
