@@ -5,3 +5,4 @@
 * [[Usage Example]]
 * [[Commands]]
 * [[Permissions]]
+* [[Configuration]]
