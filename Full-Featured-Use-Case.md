@@ -2,18 +2,24 @@
 Suppose you have a Role Play Server. You have a team of staff members you trust. You want to provide them with OP permission, but do not want them to carry the OP permissions all the time,. They shoud only have OP when they need it. So you want to setup a system where they can claim OP on their own.
 
 ## Enable Luckperms Auto-op
-LuckPerms has a feature called "autoop". If enabled, any user with the permission "luckperms.autoop" will automatically be granted server operator status. So the first step is to remove existing classic OPs from the server. Check the file `ops.jyon` in the main directory, and remove all OPs listed there with `deop` command.
+LuckPerms has a feature called "autoop". If enabled, any user with the permission "luckperms.autoop" will automatically be granted server operator status. So the first step is to remove existing classic OPs from the server. Check the file `ops.json` in the main directory, and remove all OPs listed there with `deop` command. (Note: According to the LuckPerms documentaion the last step is not needed, but we've seen some strange side effects if users are left there)
 
-Thenh goto then LuckPerms configuration file plugins/LuckPerms/config.yml and chang ethe following settings:
+Then goto then LuckPerms configuration file plugins/LuckPerms/config.yml and change the following settings:
 enable-ops: false
 auto-op: true
 temporary-add-behaviour: replace
 
 ## Create LuckPerms group
+Call the LuckPerms editor with `lp editor` and create the following groups:
 
+    Name: alveran
+    permisson: luckperms.autoop
 
+and
 
+    Name: serveradmins
+    permissions: alveran.priest
+                 alveran.acolyte
 
-When this feature is enabled, the classic OP is disabled and OP is bound to a specific permission. So everyone having this permission is OP, others not. 
-
+Then add your staff admins to the "serveradmins" group. Then "alveran" group stays empty.
 
