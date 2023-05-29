@@ -7,4 +7,5 @@
 * [[Permissions]]
 * [[Configuration]]
 * [[API]]
+* [[Full featured use case]]
 * [[Final Remarks]]
