@@ -4,6 +4,8 @@ For different languages you can add the 5-digit country code or the 2-digit coun
 
 In some messages you can use "%s" as a placeholder for the playername.
 
+The default message file contains all possible messages.
+
 Example:
 
     NOTIFY_BLESSED: "%s has been blessed by Alveran"
