@@ -43,5 +43,18 @@ Goto then LuckPerms configuration file `plugins/LuckPerms/config.yml` and change
     auto-op: true
     temporary-add-behaviour: replace
 
+## Configure Alveran
+Now it's time to configure Alveran. Edit the Alveran config at `plugins/Alveran/config.yml` and change the following values:
+
+    enableSanctuary: true
+    player-can-execute-command: false
+
+## Restart Minecraft Server
+For the configuration changes to take effect, you need to reboot the server. After all configuration is done, do this now.
+
+
+
+
+
 
 
