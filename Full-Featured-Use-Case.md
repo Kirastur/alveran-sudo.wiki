@@ -25,13 +25,14 @@ Select a pressure plate and place it inside the region. This plate will later be
 Now we add some featues to the region. Normal players should not enter the region and get an appropriate deny message. Allowed are only memers of the serveradmins group, and they should get a welcome message. Enter the following commands at the server console:
 
     rg addmember alveran -w world g:serveradmins
-    rg flag alveran -w world entry deny
+    rg flag alveran -w world entry -g nonmembers deny
 
 An example for greeting and deny in German are:
 
     rg flag alveran -w world greeting &7Eine geheimnisvolle Stimme flüstert:\n&5Trete vor und empfange die Weihe zum OP.
     rg flag alveran -w world entry-deny-message Du bist nicht würdig, Alveran zu betreten!
 
+**Hint**: If you test the region settings and can enter the region without beeing member of the group, check if you are OP. OPs are alway granted region entry.
 
 
 
