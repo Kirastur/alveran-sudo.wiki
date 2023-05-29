@@ -52,6 +52,25 @@ Now it's time to configure Alveran. Edit the Alveran config at `plugins/Alveran/
 ## Restart Minecraft Server
 For the configuration changes to take effect, you need to reboot the server. After all configuration is done, do this now.
 
+## Test
+Be sure you have removed classic OP from your player. Then add your player to the _serveradmins_ group. Enter the game and walk into the alveran region. You shoud receive a greeting message.
+
+Now step on the pressure plate. You should hear the sound and get a message that you are OP now. Goto the server console and test this by entering
+
+    lp user <Playername> info
+
+You should see a message like this:
+
+    [LP] - Temporary Parent Groups:
+    [LP]     > alveran
+    [LP]     -    expires in 23 hours 57 minutes 17 seconds
+
+Confirm that you are a temporary member of the "alveran" group. Now check your OP permissions by doing some things only OP can do.
+
+Log-out and Log-in again. You should get a message that you have lost the Alveran blessing. Test that you are no longer OP.
+
+At last, remove yourself from the "serveradmins" group. Now you should not be able to enter the alveran region.
+
 
 
 
