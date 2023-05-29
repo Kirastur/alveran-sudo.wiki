@@ -1,14 +1,6 @@
 ## Introduction
 Suppose you have a Role Play Server. You have a team of staff members you trust. You want to provide them with OP permission, but do not want them to carry the OP permissions all the time,. They shoud only have OP when they need it. So you want to setup a system where they can claim OP on their own.
 
-## Enable Luckperms Auto-op
-LuckPerms has a feature called "autoop". If enabled, any user with the permission "luckperms.autoop" will automatically be granted server operator status. So the first step is to remove existing classic OPs from the server. Check the file `ops.json` in the main directory, and remove all OPs listed there with `deop` command. (Note: According to the LuckPerms documentaion the last step is not needed, but we've seen some strange side effects if users are left there)
-
-Then goto then LuckPerms configuration file plugins/LuckPerms/config.yml and change the following settings:
-enable-ops: false
-auto-op: true
-temporary-add-behaviour: replace
-
 ## Create LuckPerms group
 Call the LuckPerms editor with `lp editor` and create the following groups:
 
@@ -22,4 +14,20 @@ and
                  alveran.acolyte
 
 Then add your staff admins to the "serveradmins" group. Then "alveran" group stays empty.
+
+## Create Worldguard region
+Goto you minecraft server as OP and collect the Worldedit wand with `//wand`. Mark a region (left moueclick for the 1st corner, right mouseclick for the 2nd corner). Then use `/rg create alveran` to create a new region called "alveran" in Worldguard.
+
+
+
+
+## Enable Luckperms Auto-op
+LuckPerms has a feature called "autoop". If enabled, any user with the permission "luckperms.autoop" will automatically be granted server operator status. So the first step is to remove existing classic OPs from the server. Check the file `ops.json` in the main directory, and remove all OPs listed there with `deop` command. (Note: According to the LuckPerms documentaion the last step is not needed, but we've seen some strange side effects if users are left there)
+
+Then goto then LuckPerms configuration file plugins/LuckPerms/config.yml and change the following settings:
+enable-ops: false
+auto-op: true
+temporary-add-behaviour: replace
+
+
 
