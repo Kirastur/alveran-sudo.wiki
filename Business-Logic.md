@@ -9,8 +9,10 @@ The action is player-related. All players fullfilling the following two conditio
 1. The Player must stay in a specific region (Conscious decision)
 1. Player must have a specific "can get" permission (Authorization)
 
+Furthermore at least on "grantor" player must also stay in this region. Grantor and requester can be the same player.
+
 ## Action
 When the conditions are fullfilled, the player receives a "blessing". In technical terms, the player is temporary added to a LuckPerms group.
 
 ## Notifications
-Every time the player gets this specific LuckPerms group membership, a whisper is sent to the player, regardless if the membership was received by the action above or manually by a LuckPerms command. You can configure if also a whisper should be sent when the player looses the group membership, e.g. after the time runs out.
+Every time the player gets this specific LuckPerms group membership, a whisper is sent to the player, regardless if the membership was received by the action above or manually by a LuckPerms command. You can configure if also a whisper should be sent when the player looses the group membership, e.g. after the time runs out. Optionally you can play a sound.
