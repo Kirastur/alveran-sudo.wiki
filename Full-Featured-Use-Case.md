@@ -18,11 +18,14 @@ Then add your staff admins to the "serveradmins" group. Then "alveran" group sta
 ## Create Worldguard region
 Goto you minecraft server as OP and collect the Worldedit wand with `//wand`. Mark a region (left moueclick for the 1st corner, right mouseclick for the 2nd corner). Then use `/rg create alveran` to create a new region called "alveran" in Worldguard.
 
-# Prepare the Alveran automatism
+## Prepare the Alveran automatism
 Select a pressure plate and place it inside the region. This plate will later be used as a trigger for the alveran blessing action.
 
-# Style up the region
+## Style up the region
 Now we add some featues to the region. Player without alveran permission should not enter the region and get an appropriate deny message. And allowed player should get a welcome message.
+
+    /rg addmember alveran g:serveradmins
+    /rg flag alveran entry deny
 
 
 
