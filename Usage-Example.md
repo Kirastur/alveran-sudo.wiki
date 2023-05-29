@@ -2,7 +2,7 @@
 For a simple implementation, do the following: 
 1. Create a region in WorldGuard and name it "alveran".
 1. Create a LuckPerms Group and name it "alveran".
-1. Give your player the permission "alveran.acolyte".
+1. Give your player the permissions "alveran.priest" and "alveran.acolyte".
 1. With you player move inside the region.
 1. Execute "/alveran" from the console or form a command block.
 
