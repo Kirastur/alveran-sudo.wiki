@@ -34,24 +34,14 @@ An example for greeting and deny in German are:
 
 **Hint**: If you test the region settings and can enter the region without beeing member of the group, check if you are OP. OPs are alway granted region entry.
 
-
-
-
-
-
-
-
-
-
-
-
 ## Enable Luckperms Auto-op
-LuckPerms has a feature called "autoop". If enabled, any user with the permission "luckperms.autoop" will automatically be granted server operator status. So the first step is to remove existing classic OPs from the server. Check the file `ops.json` in the main directory, and remove all OPs listed there with `deop` command. (Note: According to the LuckPerms documentaion the last step is not needed, but we've seen some strange side effects if users are left there)
+LuckPerms has a feature called "autoop". If enabled, any user with the permission "luckperms.autoop" will automatically be granted server operator status. So the first step is to remove existing classic OPs from the server. Check the file `ops.json` in the main directory, and remove all OPs listed there with `deop` command. (Note: According to the LuckPerms documentaion the last step is not needed, but we've seen some strange side effects if users are left there).
 
-Then goto then LuckPerms configuration file plugins/LuckPerms/config.yml and change the following settings:
-enable-ops: false
-auto-op: true
-temporary-add-behaviour: replace
+Goto then LuckPerms configuration file `plugins/LuckPerms/config.yml` and change the following settings:
+
+    enable-ops: false
+    auto-op: true
+    temporary-add-behaviour: replace
 
 
 
