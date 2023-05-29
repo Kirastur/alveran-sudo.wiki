@@ -2,7 +2,7 @@
 * [[Overview]]
 * [[Plugin Prerequisits]]
 * [[Business Logic]]
-* [[Usage Example]]
+* [[First Steps]]
 * [[Commands]]
 * [[Permissions]]
 * [[Configuration]]
