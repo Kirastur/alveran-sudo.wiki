@@ -6,6 +6,7 @@
 * [[Commands]]
 * [[Permissions]]
 * [[Configuration]]
+* [[Messages and Translation]]
 * [[API]]
 * [[Full featured use case]]
 * [[Final Remarks]]
